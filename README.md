@@ -29,6 +29,7 @@ n8n · Ollama (lokalne LLM) · REST API · Webhooki · Telegram · Gmail · Goog
 
 ### Certyfikaty
 
+- **n8n Integrations: APIs & Connected Workflows (N8N102)**, n8n Academy, 11.2026
 - **n8n Essentials: Your First Workflows (N8N101)**, n8n Academy, 11.2026
 - Praktyczny kurs z wykorzystania AI w pracy zawodowej: modele AI, n8n, Make, Zapier (52 h), 11.2026
 
